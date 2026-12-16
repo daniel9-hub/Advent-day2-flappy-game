@@ -6,7 +6,7 @@ signal died
 const SPEED = 250.0
 #how fast santa flies forwards. change me!!
 
-const GRAVITY = 1500.0
+const GRAVITY = 2500.0
 #how strongly santa gets pulled down
 
 const FLAP_STRENGTH = -500.0
