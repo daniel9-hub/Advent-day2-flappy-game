@@ -2,18 +2,26 @@
 
 [ext_resource type="Texture2D" uid="uid://co6xp3os5j3rh" path="res://icon.svg" id="1_4flbx"]
 [ext_resource type="Script" uid="uid://bjgp3x43hg4at" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://i18xntuvlvsp" path="res://c9708bef-146a-4cb2-935c-ca8a06405721_removalai_preview.png" id="3_i3pqv"]
 
 [node name="player" type="CharacterBody2D" unique_id=1688820588]
 script = ExtResource("1_onrkg")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2072410301]
+scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_4flbx")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D" unique_id=1337487457]
+position = Vector2(-27.999996, -24)
+scale = Vector2(-0.4, 0.4)
+texture = ExtResource("3_i3pqv")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=80876623]
 position = Vector2(-0.5000032, -0.4999981)
-scale = Vector2(0.8154296, 0.80566406)
+scale = Vector2(0.38359135, 0.39924493)
 polygon = PackedVector2Array(59.1, -64, -59, -64, -63.8, -59, -64, 61, -60.3, 64, 59.6, 64, 63.9, 59, 64, -61.1)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1929721146]
+ignore_rotation = false
 limit_top = 0
 limit_bottom = 640

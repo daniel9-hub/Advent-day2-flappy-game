@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c37iqqesn0kvs"]
 
 [ext_resource type="Script" uid="uid://yyxsweulgxh5" path="res://icicles.gd" id="1_2retr"]
-[ext_resource type="Texture2D" uid="uid://co6xp3os5j3rh" path="res://icon.svg" id="1_loc12"]
+[ext_resource type="Texture2D" uid="uid://dji2qs1hx44dt" path="res://icicle.png" id="2_2retr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bx3dq"]
 size = Vector2(10, 200)
@@ -15,7 +15,7 @@ position = Vector2(0, -310)
 [node name="Sprite2D" type="Sprite2D" parent="top_icicle" unique_id=2103347428]
 rotation = -3.1415927
 scale = Vector2(0.5, 3.125)
-texture = ExtResource("1_loc12")
+texture = ExtResource("2_2retr")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="top_icicle" unique_id=627026136]
 position = Vector2(-1.6609549e-06, -11.000008)
@@ -28,7 +28,7 @@ position = Vector2(0, 310)
 
 [node name="Sprite2D" type="Sprite2D" parent="bottom_icicle2" unique_id=1310680635]
 scale = Vector2(0.5, 3.125)
-texture = ExtResource("1_loc12")
+texture = ExtResource("2_2retr")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="bottom_icicle2" unique_id=1424961494]
 position = Vector2(0, 10.5000305)
