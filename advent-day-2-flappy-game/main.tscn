@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://df1slayl80vuo"]
 
+[ext_resource type="Script" uid="uid://b5eypa0nx4m4h" path="res://main.gd" id="1_h2yge"]
 [ext_resource type="PackedScene" uid="uid://cc7ix5o6ol0nc" path="res://player.tscn" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://co6xp3os5j3rh" path="res://icon.svg" id="2_0xm2m"]
 
@@ -75,7 +76,11 @@ texture_region_size = Vector2i(64, 64)
 tile_size = Vector2i(64, 64)
 sources/0 = SubResource("TileSetAtlasSource_h2yge")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bx3dq"]
+size = Vector2(3000, 64)
+
 [node name="main" type="Node2D" unique_id=1467664795]
+script = ExtResource("1_h2yge")
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1643690839]
 repeat_size = Vector2(1152, 0)
@@ -87,3 +92,13 @@ tile_set = SubResource("TileSet_ig7tw")
 [node name="player" parent="." unique_id=1688820588 instance=ExtResource("1_ig7tw")]
 position = Vector2(0, 320)
 motion_mode = 1
+
+[node name="borders" type="StaticBody2D" parent="." unique_id=1484160351]
+
+[node name="ceiling_hackclub_com" type="CollisionShape2D" parent="borders" unique_id=1354519503]
+position = Vector2(0, 32)
+shape = SubResource("RectangleShape2D_bx3dq")
+
+[node name="floor" type="CollisionShape2D" parent="borders" unique_id=2070121994]
+position = Vector2(0, 608)
+shape = SubResource("RectangleShape2D_bx3dq")
