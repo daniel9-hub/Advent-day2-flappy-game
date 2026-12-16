@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://df1slayl80vuo"]
+
+[ext_resource type="PackedScene" uid="uid://cc7ix5o6ol0nc" path="res://player.tscn" id="1_ig7tw"]
+
+[node name="main" type="Node2D" unique_id=1467664795]
+
+[node name="player" parent="." unique_id=1688820588 instance=ExtResource("1_ig7tw")]
+position = Vector2(577, 567)
+motion_mode = 1
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=1463301183]
+limit_top = 0
+limit_bottom = 640
